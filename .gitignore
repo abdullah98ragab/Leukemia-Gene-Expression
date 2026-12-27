@@ -1,0 +1,18 @@
+# Generated results and locally obtained input data
+results/
+data/
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Local credentials/configuration
+.env
+.env.*
+*.pem
+*.key
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
